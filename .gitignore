@@ -1,0 +1,30 @@
+# Archivos de IDE
+*.iml
+.idea/
+.gradle
+/local.properties
+
+# Archivos específicos de .idea que se suelen colar
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Archivos de compilación
+/build
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Config de VS Code
+.vscode/
